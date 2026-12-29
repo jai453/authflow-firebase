@@ -463,3 +463,11 @@ body {
     margin-left: 60px;
   }
 }
+input {
+  color: #1f2937 !important;
+}
+
+input::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
