@@ -1,16 +1,98 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# AuthFlow – Firebase Authentication
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A beginner-friendly authentication web application built using **React and Firebase**. AuthFlow provides a simple and modern interface for users to create accounts, sign in, and securely manage their authentication sessions.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User Registration with Email and Password
+- User Login
+- User Logout
+- Authentication State Management
+- Responsive and Modern User Interface
+- Show/Hide Password
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Authentication:** Firebase Authentication
+- **Styling:** CSS
+- **Version Control:** Git and GitHub
+
+## Project Structure
+
+```text
+firebase-auth-app/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── firebase.js
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/jai453/authflow-firebase.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd authflow-firebase
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Firebase
+
+- Create a project in the [Firebase Console](https://console.firebase.google.com/).
+- Register a web application.
+- Enable Email/Password authentication.
+- Configure your Firebase web app credentials in `src/firebase.js`.
+
+### 5. Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal to access AuthFlow.
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+- How Firebase Authentication works.
+- How to integrate Firebase with React.
+- How to implement user registration and login.
+- How to manage authentication state.
+- How to use Git and GitHub for version control.
+
+## Author
+
+**Jai Harini**
+
+GitHub: [@jai453](https://github.com/jai453)
+
+---
+
+*Built as a hands-on learning project to explore React and Firebase Authentication.*
+
